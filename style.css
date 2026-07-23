@@ -1,0 +1,768 @@
+/* =========================
+   RESET
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+/* =========================
+   BODY
+========================= */
+
+body {
+
+    min-height: 100vh;
+
+    overflow: hidden;
+
+    background:
+
+        radial-gradient(
+            circle at 50% 40%,
+            #29201b 0%,
+            #15110f 35%,
+            #080706 75%
+        );
+
+    color: #f5eadb;
+
+    font-family:
+        Georgia,
+        'Times New Roman',
+        serif;
+
+    transition:
+        opacity 1.2s ease,
+        transform 1.2s ease;
+}
+
+
+/* =========================
+   STARS
+========================= */
+
+.stars span {
+
+    position: absolute;
+
+    color: #d8b98a;
+
+    font-size: 18px;
+
+    opacity: 0.6;
+
+    animation:
+
+        twinkle
+        3s
+        ease-in-out
+        infinite
+        alternate;
+}
+
+
+/* Individual Star Positions */
+
+.stars span:nth-child(1) {
+
+    top: 10%;
+
+    left: 12%;
+
+    animation-delay: 0s;
+}
+
+
+.stars span:nth-child(2) {
+
+    top: 18%;
+
+    right: 15%;
+
+    animation-delay: 1s;
+}
+
+
+.stars span:nth-child(3) {
+
+    top: 35%;
+
+    left: 7%;
+
+    animation-delay: 2s;
+}
+
+
+.stars span:nth-child(4) {
+
+    top: 45%;
+
+    right: 8%;
+
+    animation-delay: 0.5s;
+}
+
+
+.stars span:nth-child(5) {
+
+    bottom: 18%;
+
+    left: 15%;
+
+    animation-delay: 1.5s;
+}
+
+
+.stars span:nth-child(6) {
+
+    bottom: 12%;
+
+    right: 20%;
+
+    animation-delay: 2.5s;
+}
+
+
+.stars span:nth-child(7) {
+
+    top: 7%;
+
+    right: 45%;
+
+    animation-delay: 3s;
+}
+
+
+/* =========================
+   MAIN PAGE
+========================= */
+
+.intro-page {
+
+    min-height: 100vh;
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+
+    justify-content: center;
+
+    text-align: center;
+
+    padding: 30px;
+
+    position: relative;
+
+    z-index: 2;
+
+    animation:
+
+        pageAppear
+        2s
+        ease;
+}
+
+
+/* =========================
+   TOP TEXT
+========================= */
+
+.top-text {
+
+    font-family:
+
+        'Segoe UI',
+        sans-serif;
+
+    font-size: 12px;
+
+    letter-spacing: 4px;
+
+    text-transform: uppercase;
+
+    color: #a8957e;
+
+    margin-bottom: 20px;
+
+    animation:
+
+        fadeUp
+        1.5s
+        ease;
+}
+
+
+/* =========================
+   MAIN HEADING
+========================= */
+
+h1 {
+
+    font-size:
+
+        clamp(
+            45px,
+            8vw,
+            95px
+        );
+
+    line-height: 0.95;
+
+    letter-spacing: 8px;
+
+    font-weight: 400;
+
+    color: #f4e8d6;
+
+    text-shadow:
+
+        0 0 25px
+        rgba(
+            210,
+            170,
+            110,
+            0.25
+        );
+
+    animation:
+
+        titleReveal
+        2s
+        ease;
+}
+
+
+/* 20TH Highlight */
+
+h1 span {
+
+    color: #c8a46b;
+
+    font-style: italic;
+
+    text-shadow:
+
+        0 0 25px
+        rgba(
+            200,
+            164,
+            107,
+            0.5
+        );
+}
+
+
+/* =========================
+   SUBTITLE
+========================= */
+
+.subtitle {
+
+    margin-top: 20px;
+
+    line-height: 1.8;
+
+    font-size: 15px;
+
+    color: #a99a8b;
+
+    letter-spacing: 1px;
+
+    animation:
+
+        fadeUp
+        2s
+        ease;
+}
+
+
+/* =========================
+   PHOTO CARD
+========================= */
+
+.photo-card {
+
+    position: relative;
+
+    margin-top: 25px;
+
+    padding: 10px 10px 20px;
+
+    width: 170px;
+
+    background:
+
+        #eee5d7;
+
+    box-shadow:
+
+        0 15px 40px
+        rgba(
+            0,
+            0,
+            0,
+            0.6
+        );
+
+    transform:
+
+        rotate(-4deg);
+
+    animation:
+
+        photoFloat
+        4s
+        ease-in-out
+        infinite;
+}
+
+
+/* Photo */
+
+.photo-card img {
+
+    display: block;
+
+    width: 150px;
+
+    height: 180px;
+
+    object-fit: cover;
+
+    filter:
+
+        sepia(10%)
+        contrast(1.05);
+}
+
+
+/* Photo Caption */
+
+.photo-card p {
+
+    color: #51463c;
+
+    font-family:
+
+        'Segoe UI',
+        sans-serif;
+
+    font-size: 11px;
+
+    margin-top: 10px;
+
+    letter-spacing: 1px;
+}
+
+
+/* Tape */
+
+.photo-tape {
+
+    position: absolute;
+
+    width: 65px;
+
+    height: 20px;
+
+    top: -10px;
+
+    left: 52px;
+
+    background:
+
+        rgba(
+            210,
+            190,
+            155,
+            0.75
+        );
+
+    transform:
+
+        rotate(-5deg);
+
+    z-index: 3;
+}
+
+
+/* =========================
+   QUESTION TEXT
+========================= */
+
+.question {
+
+    margin-top: 25px;
+
+    font-size: 14px;
+
+    line-height: 1.7;
+
+    color: #b9aa99;
+
+    animation:
+
+        fadeUp
+        2.5s
+        ease;
+}
+
+
+/* =========================
+   UNLOCK BUTTON
+========================= */
+
+.unlock-btn {
+
+    margin-top: 20px;
+
+    padding: 15px 25px;
+
+    border: 1px solid
+        #a9875a;
+
+    border-radius: 50px;
+
+    background:
+
+        rgba(
+            30,
+            24,
+            20,
+            0.8
+        );
+
+    color: #d6b47b;
+
+    font-family:
+
+        'Segoe UI',
+        sans-serif;
+
+    font-size: 12px;
+
+    letter-spacing: 2px;
+
+    cursor: pointer;
+
+    position: relative;
+
+    overflow: hidden;
+
+    transition:
+
+        0.4s ease;
+
+    box-shadow:
+
+        0 0 0
+        rgba(
+            205,
+            165,
+            100,
+            0
+        );
+
+    animation:
+
+        buttonAppear
+        3s
+        ease;
+}
+
+
+/* Button Shine */
+
+.unlock-btn::before {
+
+    content: "";
+
+    position: absolute;
+
+    top: 0;
+
+    left: -100%;
+
+    width: 100%;
+
+    height: 100%;
+
+    background:
+
+        linear-gradient(
+            90deg,
+            transparent,
+            rgba(
+                255,
+                255,
+                255,
+                0.2
+            ),
+            transparent
+        );
+
+    transition:
+
+        0.6s ease;
+}
+
+
+.unlock-btn:hover::before {
+
+    left: 100%;
+}
+
+
+.unlock-btn:hover {
+
+    transform:
+
+        translateY(-5px)
+        scale(1.05);
+
+    border-color: #e2c18c;
+
+    color: #f5dfb8;
+
+    box-shadow:
+
+        0 0 25px
+        rgba(
+            203,
+            163,
+            100,
+            0.35
+        );
+}
+
+
+/* Lock */
+
+.lock {
+
+    margin-right: 8px;
+
+    font-size: 15px;
+}
+
+
+/* Arrow */
+
+.arrow {
+
+    margin-left: 10px;
+
+    font-size: 18px;
+
+    transition:
+
+        0.3s ease;
+}
+
+
+.unlock-btn:hover .arrow {
+
+    transform:
+
+        translateX(6px);
+}
+
+
+/* =========================
+   PAGE EXIT
+========================= */
+
+body.page-exit {
+
+    opacity: 0;
+
+    transform:
+
+        scale(1.1);
+}
+
+
+/* =========================
+   ANIMATIONS
+========================= */
+
+@keyframes twinkle {
+
+    from {
+
+        opacity: 0.2;
+
+        transform:
+            scale(0.7);
+    }
+
+    to {
+
+        opacity: 1;
+
+        transform:
+            scale(1.3);
+    }
+}
+
+
+@keyframes pageAppear {
+
+    from {
+
+        opacity: 0;
+
+        transform:
+            scale(1.1);
+    }
+
+    to {
+
+        opacity: 1;
+
+        transform:
+            scale(1);
+    }
+}
+
+
+@keyframes titleReveal {
+
+    from {
+
+        opacity: 0;
+
+        transform:
+            translateY(30px);
+
+        letter-spacing: 20px;
+    }
+
+    to {
+
+        opacity: 1;
+
+        transform:
+            translateY(0);
+
+        letter-spacing: 8px;
+    }
+}
+
+
+@keyframes fadeUp {
+
+    from {
+
+        opacity: 0;
+
+        transform:
+            translateY(20px);
+    }
+
+    to {
+
+        opacity: 1;
+
+        transform:
+            translateY(0);
+    }
+}
+
+
+@keyframes photoFloat {
+
+    0%,
+    100% {
+
+        transform:
+            rotate(-4deg)
+            translateY(0);
+    }
+
+    50% {
+
+        transform:
+            rotate(2deg)
+            translateY(-12px);
+    }
+}
+
+
+@keyframes buttonAppear {
+
+    from {
+
+        opacity: 0;
+
+        transform:
+            translateY(20px);
+    }
+
+    to {
+
+        opacity: 1;
+
+        transform:
+            translateY(0);
+    }
+}
+
+
+/* =========================
+   MOBILE RESPONSIVE
+========================= */
+
+@media (max-width: 600px) {
+
+
+    h1 {
+
+        font-size: 45px;
+
+        letter-spacing: 5px;
+    }
+
+
+    .photo-card {
+
+        width: 155px;
+    }
+
+
+    .photo-card img {
+
+        width: 135px;
+
+        height: 165px;
+    }
+
+
+    .top-text {
+
+        font-size: 10px;
+
+        letter-spacing: 2px;
+    }
+
+
+    .subtitle {
+
+        font-size: 13px;
+    }
+
+
+    .unlock-btn {
+
+        font-size: 10px;
+
+        padding: 14px 20px;
+    }
+
+}

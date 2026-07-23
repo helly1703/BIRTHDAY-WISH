@@ -1,0 +1,945 @@
+/* =================================
+   PAGE 2
+   BIRTHDAY CELEBRATION
+================================= */
+
+.birthday-page {
+
+    min-height: 100vh;
+
+    overflow: hidden;
+
+    background:
+
+        radial-gradient(
+            circle at center,
+            #30251d 0%,
+            #17120f 45%,
+            #070605 100%
+        );
+
+    color: #f5eadb;
+
+    transition:
+
+        background 2s ease;
+}
+
+
+/* =================================
+   BIRTHDAY STARS
+================================= */
+
+.birthday-stars span {
+
+    position: absolute;
+
+    color: #d6b27a;
+
+    font-size: 20px;
+
+    animation:
+
+        birthdayTwinkle
+        3s
+        infinite
+        alternate;
+}
+
+
+.birthday-stars span:nth-child(1) {
+
+    top: 8%;
+
+    left: 10%;
+}
+
+
+.birthday-stars span:nth-child(2) {
+
+    top: 20%;
+
+    right: 12%;
+
+    animation-delay: 1s;
+}
+
+
+.birthday-stars span:nth-child(3) {
+
+    bottom: 20%;
+
+    left: 8%;
+
+    animation-delay: 2s;
+}
+
+
+.birthday-stars span:nth-child(4) {
+
+    bottom: 10%;
+
+    right: 15%;
+
+    animation-delay: 1.5s;
+}
+
+
+.birthday-stars span:nth-child(5) {
+
+    top: 40%;
+
+    left: 5%;
+
+    animation-delay: 0.5s;
+}
+
+
+.birthday-stars span:nth-child(6) {
+
+    top: 50%;
+
+    right: 5%;
+
+    animation-delay: 2.5s;
+}
+
+
+/* =================================
+   FAIRY LIGHTS
+================================= */
+
+.fairy-lights {
+
+    position: absolute;
+
+    top: 0;
+
+    left: 0;
+
+    width: 100%;
+
+    display: flex;
+
+    justify-content: space-around;
+
+    padding: 15px 5%;
+
+    z-index: 5;
+}
+
+
+.fairy-lights span {
+
+    width: 9px;
+
+    height: 9px;
+
+    border-radius: 50%;
+
+    background: #574b3c;
+
+    box-shadow:
+
+        0 0 0 transparent;
+
+    transition: 1s ease;
+}
+
+
+.lights-on .fairy-lights span {
+
+    background: #ffd98a;
+
+    box-shadow:
+
+        0 0 10px #ffd98a,
+
+        0 0 25px #d9a84e,
+
+        0 0 40px #d9a84e;
+
+    animation:
+
+        lightGlow
+        1.5s
+        infinite
+        alternate;
+}
+
+
+/* =================================
+   CELEBRATION CONTENT
+================================= */
+
+.celebration {
+
+    position: relative;
+
+    z-index: 3;
+
+    min-height: 100vh;
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+
+    justify-content: center;
+
+    text-align: center;
+
+    padding: 30px;
+
+    animation:
+
+        celebrationAppear
+        2s
+        ease;
+}
+
+
+/* =================================
+   CHAPTER LABEL
+================================= */
+
+.chapter-label {
+
+    font-family:
+
+        'Segoe UI',
+        sans-serif;
+
+    font-size: 11px;
+
+    letter-spacing: 5px;
+
+    color: #ad987e;
+
+    margin-bottom: 10px;
+}
+
+
+/* =================================
+   SWEET TITLE
+================================= */
+
+.sweet-title {
+
+    font-size:
+
+        clamp(
+            55px,
+            10vw,
+            110px
+        );
+
+    line-height: 0.8;
+
+    font-weight: 400;
+
+    letter-spacing: 8px;
+
+    color: #f3e4d1;
+}
+
+
+.sweet-title span {
+
+    color: #cba66c;
+
+    font-style: italic;
+
+    text-shadow:
+
+        0 0 25px
+        rgba(
+            210,
+            170,
+            100,
+            0.5
+        );
+}
+
+
+.birthday-subtitle {
+
+    margin-top: 15px;
+
+    color: #a99a8b;
+
+    font-size: 14px;
+
+    letter-spacing: 2px;
+}
+
+
+/* =================================
+   MEMORY CARD
+================================= */
+
+.memory-card {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 18px;
+
+    margin-top: 25px;
+
+    padding: 12px 18px 12px 12px;
+
+    background:
+
+        rgba(
+            238,
+            229,
+            215,
+            0.95
+        );
+
+    color: #4d4238;
+
+    transform:
+
+        rotate(-2deg);
+
+    box-shadow:
+
+        0 15px 35px
+        rgba(
+            0,
+            0,
+            0,
+            0.5
+        );
+
+    animation:
+
+        memoryFloat
+        4s
+        infinite
+        ease-in-out;
+}
+
+
+.memory-image img {
+
+    width: 105px;
+
+    height: 125px;
+
+    object-fit: cover;
+}
+
+
+.memory-text {
+
+    width: 145px;
+
+    text-align: left;
+}
+
+
+.memory-text p {
+
+    font-size: 11px;
+
+    line-height: 1.5;
+
+    font-family:
+
+        'Segoe UI',
+        sans-serif;
+}
+
+
+.memory-text h2 {
+
+    margin-top: 10px;
+
+    font-size: 18px;
+
+    font-weight: 500;
+
+    color: #6b4d37;
+}
+
+
+/* =================================
+   CAKE SECTION
+================================= */
+
+.cake-section {
+
+    position: relative;
+
+    margin-top: 35px;
+
+    width: 330px;
+
+    height: 145px;
+}
+
+
+/* =================================
+   20 CANDLES
+================================= */
+
+.candle-container {
+
+    position: absolute;
+
+    top: 0;
+
+    left: 50%;
+
+    transform:
+
+        translateX(-50%);
+
+    width: 300px;
+
+    display: flex;
+
+    justify-content: center;
+
+    gap: 2px;
+
+    z-index: 3;
+}
+
+
+.candle {
+
+    position: relative;
+
+    width: 8px;
+
+    height: 35px;
+
+    background:
+
+        linear-gradient(
+            90deg,
+            #d5ae72,
+            #fff0c8,
+            #b88c51
+        );
+
+    border-radius: 3px 3px 0 0;
+}
+
+
+.candle i {
+
+    position: absolute;
+
+    width: 8px;
+
+    height: 12px;
+
+    top: -13px;
+
+    left: 0;
+
+    border-radius: 50% 50% 50% 50%;
+
+    background: #ffbd52;
+
+    box-shadow:
+
+        0 0 8px #ffbd52,
+
+        0 0 18px #ff9d00;
+
+    animation:
+
+        flame
+        0.8s
+        infinite
+        alternate;
+}
+
+
+/* Candle Goes Out */
+
+.candle.off i {
+
+    opacity: 0;
+
+    transform:
+
+        scale(0);
+}
+
+
+/* =================================
+   CAKE
+================================= */
+
+.cake {
+
+    position: absolute;
+
+    bottom: 0;
+
+    left: 50%;
+
+    transform:
+
+        translateX(-50%);
+
+    width: 260px;
+
+    height: 105px;
+}
+
+
+.cake-top {
+
+    position: absolute;
+
+    top: 25px;
+
+    width: 260px;
+
+    height: 35px;
+
+    border-radius: 50%;
+
+    background:
+
+        #d8b27b;
+
+    box-shadow:
+
+        0 0 15px
+        rgba(
+            210,
+            165,
+            90,
+            0.5
+        );
+}
+
+
+.cake-body {
+
+    position: absolute;
+
+    top: 40px;
+
+    width: 240px;
+
+    height: 55px;
+
+    left: 10px;
+
+    background:
+
+        linear-gradient(
+            90deg,
+            #b68150,
+            #efd09c,
+            #b68150
+        );
+
+    border-radius:
+
+        0 0 20px 20px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+}
+
+
+.cake-body span {
+
+    font-size: 30px;
+
+    font-weight: bold;
+
+    color: #704b2d;
+
+    font-family:
+
+        Georgia,
+        serif;
+}
+
+
+.cake-bottom {
+
+    position: absolute;
+
+    bottom: 0;
+
+    width: 270px;
+
+    height: 18px;
+
+    left: -5px;
+
+    border-radius: 50%;
+
+    background: #9a6b43;
+}
+
+
+/* =================================
+   WISH MESSAGE
+================================= */
+
+.wish-message {
+
+    margin-top: 15px;
+
+    color: #c6b29a;
+
+    font-size: 14px;
+
+    letter-spacing: 2px;
+}
+
+
+/* =================================
+   WISH BUTTON
+================================= */
+
+.wish-button {
+
+    margin-top: 15px;
+
+    padding: 13px 27px;
+
+    border: 1px solid #b79561;
+
+    border-radius: 50px;
+
+    background:
+
+        rgba(
+            40,
+            30,
+            20,
+            0.8
+        );
+
+    color: #e0bd82;
+
+    font-size: 11px;
+
+    letter-spacing: 2px;
+
+    cursor: pointer;
+
+    transition: 0.4s ease;
+}
+
+
+.wish-button:hover {
+
+    transform:
+
+        scale(1.08);
+
+    box-shadow:
+
+        0 0 25px
+        rgba(
+            220,
+            175,
+            95,
+            0.5
+        );
+}
+
+
+/* =================================
+   COUNTDOWN
+================================= */
+
+.countdown {
+
+    margin-top: 15px;
+
+    font-size: 30px;
+
+    color: #e3c28c;
+
+    min-height: 35px;
+}
+
+
+/* =================================
+   FINAL MESSAGE
+================================= */
+
+.final-message {
+
+    display: none;
+
+    animation:
+
+        finalReveal
+        2s
+        ease;
+}
+
+
+.final-message.show {
+
+    display: block;
+}
+
+
+.final-message p {
+
+    font-size: 13px;
+
+    letter-spacing: 5px;
+
+    color: #bda27b;
+}
+
+
+.final-message h2 {
+
+    margin-top: 10px;
+
+    font-size: 40px;
+
+    color: #f1dfc4;
+
+    font-weight: 400;
+}
+
+
+.final-message span {
+
+    display: block;
+
+    margin-top: 10px;
+
+    color: #aa9a8b;
+
+    font-size: 13px;
+}
+
+
+/* =================================
+   CONFETTI
+================================= */
+
+.confetti-piece {
+
+    position: fixed;
+
+    top: -20px;
+
+    width: 8px;
+
+    height: 15px;
+
+    z-index: 20;
+
+    animation:
+
+        confettiFall
+        4s
+        linear
+        forwards;
+}
+
+
+/* =================================
+   ANIMATIONS
+================================= */
+
+@keyframes birthdayTwinkle {
+
+    from {
+
+        opacity: 0.2;
+
+        transform:
+            scale(0.7);
+    }
+
+    to {
+
+        opacity: 1;
+
+        transform:
+            scale(1.3);
+    }
+}
+
+
+@keyframes lightGlow {
+
+    from {
+
+        opacity: 0.5;
+
+        transform:
+            scale(0.8);
+    }
+
+    to {
+
+        opacity: 1;
+
+        transform:
+            scale(1.3);
+    }
+}
+
+
+@keyframes flame {
+
+    from {
+
+        transform:
+            scale(0.8)
+            rotate(-5deg);
+    }
+
+    to {
+
+        transform:
+            scale(1.2)
+            rotate(5deg);
+    }
+}
+
+
+@keyframes celebrationAppear {
+
+    from {
+
+        opacity: 0;
+
+        transform:
+            scale(0.9);
+    }
+
+    to {
+
+        opacity: 1;
+
+        transform:
+            scale(1);
+    }
+}
+
+
+@keyframes memoryFloat {
+
+    0%,
+    100% {
+
+        transform:
+            rotate(-2deg)
+            translateY(0);
+    }
+
+    50% {
+
+        transform:
+            rotate(2deg)
+            translateY(-8px);
+    }
+}
+
+
+@keyframes finalReveal {
+
+    from {
+
+        opacity: 0;
+
+        transform:
+            translateY(30px)
+            scale(0.8);
+    }
+
+    to {
+
+        opacity: 1;
+
+        transform:
+            translateY(0)
+            scale(1);
+    }
+}
+
+
+@keyframes confettiFall {
+
+    0% {
+
+        transform:
+            translateY(0)
+            rotate(0deg);
+
+        opacity: 1;
+    }
+
+    100% {
+
+        transform:
+            translateY(110vh)
+            rotate(720deg);
+
+        opacity: 0;
+    }
+}
+
+
+/* =================================
+   MOBILE
+================================= */
+
+@media (max-width: 600px) {
+
+
+    .sweet-title {
+
+        font-size: 60px;
+
+        letter-spacing: 4px;
+    }
+
+
+    .memory-card {
+
+        transform:
+            scale(0.9)
+            rotate(-2deg);
+    }
+
+
+    .cake-section {
+
+        transform:
+            scale(0.8);
+
+        margin-top: 15px;
+
+        margin-bottom: -20px;
+    }
+
+
+    .final-message h2 {
+
+        font-size: 32px;
+    }
+
+}
