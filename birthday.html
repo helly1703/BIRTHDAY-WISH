@@ -8,7 +8,7 @@
     <meta name="viewport"
         content="width=device-width, initial-scale=1.0">
 
-    <title>Sweet 20 ✨</title>
+    <title>Sweet 20 🎈💗</title>
 
     <link rel="stylesheet"
         href="style.css">
@@ -16,54 +16,52 @@
 </head>
 
 
-<body class="birthday-page">
+<body class="party-page">
 
 
-    <!-- Background Stars -->
+    <!-- Colorful Background -->
 
-    <div class="birthday-stars">
+    <div class="color-bubble bubble-1"></div>
+
+    <div class="color-bubble bubble-2"></div>
+
+    <div class="color-bubble bubble-3"></div>
+
+    <div class="color-bubble bubble-4"></div>
+
+
+    <!-- Floating Stars -->
+
+    <div class="party-stars">
+
+        <span>✨</span>
+
+        <span>⭐</span>
+
+        <span>✨</span>
+
+        <span>💫</span>
 
         <span>✦</span>
-        <span>✧</span>
-        <span>✦</span>
-        <span>✧</span>
-        <span>✦</span>
-        <span>✧</span>
+
+        <span>✨</span>
 
     </div>
 
 
-    <!-- Fairy Lights -->
+    <!-- Top Floating Text -->
 
-    <div class="fairy-lights">
-
-        <span></span>
-        <span></span>
-        <span></span>
-        <span></span>
-        <span></span>
-        <span></span>
-        <span></span>
-        <span></span>
-        <span></span>
-        <span></span>
-
-    </div>
+    <div class="party-heading">
 
 
-    <!-- Main Content -->
+        <p class="small-party-text">
 
-    <main class="celebration">
-
-
-        <p class="chapter-label">
-
-            CHAPTER 20
+            THE PARTY HAS STARTED 🎉
 
         </p>
 
 
-        <h1 class="sweet-title">
+        <h1 class="sweet-20-title">
 
             SWEET
 
@@ -72,198 +70,215 @@
         </h1>
 
 
-        <p class="birthday-subtitle">
+        <div class="floating-name">
 
-            the sweetest chapter begins now...
+            <span>TRISHUUU</span>
+
+            <b>💗</b>
+
+        </div>
+
+
+    </div>
+
+
+    <!-- Photo -->
+
+    <div class="party-photo">
+
+        <div class="photo-ring"></div>
+
+
+        <img src="images/helly.jpeg"
+            alt="Trishuuu">
+
+
+        <div class="photo-caption">
+
+            birthday girl ✨
+
+        </div>
+
+    </div>
+
+
+    <!-- Birthday Message -->
+
+    <div class="birthday-message">
+
+
+        <p>
+
+            20 looks like a pretty
+
+            <span>magical</span>
+
+            chapter already ✨
 
         </p>
 
 
-        <!-- Memory Card -->
+    </div>
 
-        <div class="memory-card">
 
+    <!-- Balloon Area -->
 
-            <div class="memory-image">
+    <div class="balloon-area">
 
-                <img src="images/helly.jpeg"
-                    alt="Trishuuu">
 
-            </div>
+        <!-- Balloons -->
 
+        <button class="pop-balloon balloon-pink"
+            onclick="popBalloon(this)">
 
-            <div class="memory-text">
-
-                <p>
-
-                    to the girl who makes
-                    every moment brighter...
-
-                </p>
-
-
-                <h2>
-
-                    TRISHUUUU 🤍
-
-                </h2>
-
-            </div>
-
-
-        </div>
-
-
-        <!-- Cake Area -->
-
-        <div class="cake-section">
-
-
-            <div class="candle-container">
-
-
-                <!-- 20 Candles -->
-
-                <div class="candle"><i></i></div>
-
-                <div class="candle"><i></i></div>
-
-                <div class="candle"><i></i></div>
-
-                <div class="candle"><i></i></div>
-
-                <div class="candle"><i></i></div>
-
-                <div class="candle"><i></i></div>
-
-                <div class="candle"><i></i></div>
-
-                <div class="candle"><i></i></div>
-
-                <div class="candle"><i></i></div>
-
-                <div class="candle"><i></i></div>
-
-                <div class="candle"><i></i></div>
-
-                <div class="candle"><i></i></div>
-
-                <div class="candle"><i></i></div>
-
-                <div class="candle"><i></i></div>
-
-                <div class="candle"><i></i></div>
-
-                <div class="candle"><i></i></div>
-
-                <div class="candle"><i></i></div>
-
-                <div class="candle"><i></i></div>
-
-                <div class="candle"><i></i></div>
-
-                <div class="candle"><i></i></div>
-
-
-            </div>
-
-
-            <div class="cake">
-
-                <div class="cake-top">
-
-                </div>
-
-
-                <div class="cake-body">
-
-                    <span>20</span>
-
-                </div>
-
-
-                <div class="cake-bottom">
-
-                </div>
-
-            </div>
-
-
-        </div>
-
-
-        <!-- Wish Message -->
-
-        <div class="wish-message">
-
-
-            <p id="wishText">
-
-                Make a wish...
-
-            </p>
-
-
-        </div>
-
-
-        <!-- Button -->
-
-        <button id="wishButton"
-            class="wish-button">
-
-
-            ✨ MAKE A WISH ✨
+            🎈
 
         </button>
 
 
-        <!-- Countdown -->
+        <button class="pop-balloon balloon-blue"
+            onclick="popBalloon(this)">
 
-        <div id="countdown"
-            class="countdown">
+            🎈
 
-        </div>
-
-
-        <!-- Final Message -->
-
-        <div id="finalMessage"
-            class="final-message">
+        </button>
 
 
-            <p>
+        <button class="pop-balloon balloon-purple"
+            onclick="popBalloon(this)">
 
-                HAPPY BIRTHDAY
+            🎈
 
-            </p>
-
-
-            <h2>
-
-                TRISHUUUU 🤍
-
-            </h2>
+        </button>
 
 
-            <span>
+        <button class="pop-balloon balloon-yellow"
+            onclick="popBalloon(this)">
 
-                Welcome to your sweetest chapter yet ✨
+            🎈
 
-            </span>
-
-
-        </div>
+        </button>
 
 
-    </main>
+        <button class="pop-balloon balloon-cyan"
+            onclick="popBalloon(this)">
+
+            🎈
+
+        </button>
 
 
-    <!-- Confetti Container -->
+        <button class="pop-balloon balloon-red"
+            onclick="popBalloon(this)">
 
-    <div id="confetti-container">
+            🎈
+
+        </button>
+
 
     </div>
+
+
+    <!-- Pop Instruction -->
+
+    <div class="pop-instruction">
+
+
+        <p>
+
+            tap the balloons...
+
+        </p>
+
+
+        <h2>
+
+            POP THEM ALL! 💥
+
+        </h2>
+
+
+        <span id="balloonCount">
+
+            6 balloons left 🎈
+
+        </span>
+
+
+    </div>
+
+
+    <!-- Final Surprise -->
+
+    <div id="finalSurprise"
+        class="final-surprise">
+
+
+        <div class="final-sparkles">
+
+            ✨ 💗 ✨
+
+        </div>
+
+
+        <h2>
+
+            HAPPY BIRTHDAY
+
+        </h2>
+
+
+        <h1>
+
+            TRISHUUUU 💖
+
+        </h1>
+
+
+        <p>
+
+            WELCOME TO YOUR
+
+            <strong>
+
+                SWEET 20
+
+            </strong>
+
+            ✨
+
+        </p>
+
+
+        <div class="final-message">
+
+            May this new chapter be
+
+            full of happiness, laughter,
+
+            love and beautiful memories 🌈💗
+
+        </div>
+
+
+        <button onclick="celebrateAgain()">
+
+            🎉 CELEBRATE AGAIN 🎉
+
+        </button>
+
+
+    </div>
+
+
+    <!-- Pop Effects -->
+
+    <div id="popEffects"></div>
+
+
+    <!-- Confetti -->
+
+    <div id="confetti"></div>
 
 
     <script src="script.js"></script>

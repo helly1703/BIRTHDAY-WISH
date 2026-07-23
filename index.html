@@ -8,7 +8,7 @@
     <meta name="viewport"
         content="width=device-width, initial-scale=1.0">
 
-    <title>The 20th Chapter ✨</title>
+    <title>For Trishuuu 💗</title>
 
     <link rel="stylesheet"
         href="style.css">
@@ -16,120 +16,137 @@
 </head>
 
 
-<body>
+<body class="intro-page">
 
 
-    <!-- Background Stars -->
+    <!-- Floating Background Shapes -->
 
-    <div class="stars">
+    <div class="floating-shapes">
 
-        <span>✦</span>
-        <span>✧</span>
-        <span>✦</span>
-        <span>✧</span>
-        <span>✦</span>
-        <span>✧</span>
-        <span>✦</span>
+        <span class="shape shape-1"></span>
+
+        <span class="shape shape-2"></span>
+
+        <span class="shape shape-3"></span>
+
+        <span class="shape shape-4"></span>
+
+        <span class="shape shape-5"></span>
 
     </div>
 
 
-    <!-- Main Page -->
+    <!-- Floating Balloons -->
 
-    <main class="intro-page">
+    <div class="balloon balloon-one">
+
+        🎈
+
+    </div>
 
 
-        <!-- Small Top Text -->
+    <div class="balloon balloon-two">
 
-        <p class="top-text">
+        🎈
 
-            A little story is about to begin...
+    </div>
+
+
+    <div class="balloon balloon-three">
+
+        🎈
+
+    </div>
+
+
+    <div class="balloon balloon-four">
+
+        🎈
+
+    </div>
+
+
+    <!-- Main Content -->
+
+    <main class="intro-content">
+
+
+        <p class="little-text">
+
+            ✨ a little surprise is waiting for you ✨
 
         </p>
 
 
-        <!-- Main Heading -->
+        <h1 class="floating-title">
 
-        <h1>
+            HAPPY
 
-            THE <span>20TH</span>
-
-            <br>
-
-            CHAPTER
+            <span>BIRTHDAY</span>
 
         </h1>
 
 
-        <!-- Subtitle -->
+        <div class="name-wrapper">
 
-        <p class="subtitle">
 
-            Some chapters are written.
+            <span class="name-letter">T</span>
 
-            <br>
+            <span class="name-letter">R</span>
 
-            Some are celebrated. ✨
+            <span class="name-letter">I</span>
 
-        </p>
+            <span class="name-letter">S</span>
+
+            <span class="name-letter">H</span>
+
+            <span class="name-letter">U</span>
+
+            <span class="name-letter">U</span>
+
+            <span class="name-letter">U</span>
+
+            <span class="heart">💗</span>
+
+
+        </div>
 
 
         <!-- Photo -->
 
-        <div class="photo-card">
+        <div class="photo-wrapper">
 
 
-            <div class="photo-tape"></div>
+            <div class="photo-glow"></div>
 
 
             <img src="images/helly.jpeg"
                 alt="Trishuuu">
 
 
-            <p>
-
-                our favourite girl ♡
-
-            </p>
-
-
         </div>
 
 
-        <!-- Bottom Message -->
+        <p class="intro-message">
 
-        <p class="question">
-
-            Are you ready to open
+            Today is not just another day...
 
             <br>
 
-            your sweetest chapter yet?
+            something magical is about to begin 🌈✨
 
         </p>
 
 
         <!-- Button -->
 
-        <button class="unlock-btn"
-            onclick="openChapter()">
+        <button class="start-button"
+            onclick="startBirthday()">
 
 
-            <span class="lock">
+            <span>OPEN YOUR SURPRISE</span>
 
-                🔐
-
-            </span>
-
-
-            UNLOCK CHAPTER 20
-
-
-            <span class="arrow">
-
-                →
-
-            </span>
+            <b>✨</b>
 
 
         </button>
@@ -138,31 +155,16 @@
     </main>
 
 
-    <!-- JavaScript -->
+    <!-- Bottom Text -->
 
-    <script>
+    <p class="bottom-text">
 
-        function openChapter() {
+        made with lots of love ♡
 
-
-            document.body.classList.add(
-                "page-exit"
-            );
+    </p>
 
 
-            setTimeout(function () {
-
-
-                window.location.href =
-                    "birthday.html";
-
-
-            }, 1200);
-
-
-        }
-
-    </script>
+    <script src="script.js"></script>
 
 
 </body>
