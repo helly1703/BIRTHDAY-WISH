@@ -1,404 +1,4 @@
 /* =========================================
-   PAGE 2 - PARTY PAGE
-========================================= */
-
-.party-page {
-
-    position: relative;
-
-    min-height: 100vh;
-
-    overflow: hidden;
-
-    display: flex;
-
-    flex-direction: column;
-
-    align-items: center;
-
-    text-align: center;
-
-    background:
-
-        linear-gradient(
-            135deg,
-            #ff9de2,
-            #bca7ff,
-            #91e8ff,
-            #fff18a
-        );
-
-    background-size: 400% 400%;
-
-    animation:
-
-        partyBackground
-        12s
-        ease
-        infinite;
-
-}
-
-
-/* =========================================
-   COLORFUL BUBBLES
-========================================= */
-
-.color-bubble {
-
-    position: absolute;
-
-    border-radius: 50%;
-
-    filter: blur(4px);
-
-    opacity: 0.35;
-
-    animation:
-
-        bubbleMove
-        8s
-        ease-in-out
-        infinite
-        alternate;
-
-}
-
-
-.bubble-1 {
-
-    width: 260px;
-
-    height: 260px;
-
-    background: #ff4fc3;
-
-    top: -100px;
-
-    left: -80px;
-
-}
-
-
-.bubble-2 {
-
-    width: 300px;
-
-    height: 300px;
-
-    background: #7657ff;
-
-    top: 25%;
-
-    right: -130px;
-
-    animation-delay: 1s;
-
-}
-
-
-.bubble-3 {
-
-    width: 220px;
-
-    height: 220px;
-
-    background: #00d9ff;
-
-    bottom: -80px;
-
-    left: 10%;
-
-    animation-delay: 2s;
-
-}
-
-
-.bubble-4 {
-
-    width: 180px;
-
-    height: 180px;
-
-    background: #ffdd38;
-
-    bottom: 10%;
-
-    right: 15%;
-
-    animation-delay: 3s;
-
-}
-
-
-/* =========================================
-   PARTY STARS
-========================================= */
-
-.party-stars {
-
-    position: absolute;
-
-    inset: 0;
-
-    pointer-events: none;
-
-}
-
-
-.party-stars span {
-
-    position: absolute;
-
-    font-size: 25px;
-
-    animation:
-
-        starFloat
-        3s
-        ease-in-out
-        infinite
-        alternate;
-
-}
-
-
-.party-stars span:nth-child(1) {
-
-    top: 8%;
-
-    left: 10%;
-
-}
-
-
-.party-stars span:nth-child(2) {
-
-    top: 18%;
-
-    right: 12%;
-
-    animation-delay: 1s;
-
-}
-
-
-.party-stars span:nth-child(3) {
-
-    top: 45%;
-
-    left: 5%;
-
-    animation-delay: 2s;
-
-}
-
-
-.party-stars span:nth-child(4) {
-
-    bottom: 15%;
-
-    right: 8%;
-
-    animation-delay: 0.5s;
-
-}
-
-
-.party-stars span:nth-child(5) {
-
-    bottom: 25%;
-
-    left: 12%;
-
-    animation-delay: 1.5s;
-
-}
-
-
-.party-stars span:nth-child(6) {
-
-    top: 10%;
-
-    right: 40%;
-
-    animation-delay: 2.5s;
-
-}
-
-
-/* =========================================
-   PARTY HEADING
-========================================= */
-
-.party-heading {
-
-    position: relative;
-
-    z-index: 5;
-
-    margin-top: 35px;
-
-}
-
-
-.small-party-text {
-
-    font-size: 13px;
-
-    letter-spacing: 3px;
-
-    font-weight: 600;
-
-    color: white;
-
-    animation:
-
-        floatingText
-        3s
-        ease-in-out
-        infinite;
-
-}
-
-
-.sweet-20-title {
-
-    margin-top: 8px;
-
-    font-family: 'Baloo 2', sans-serif;
-
-    font-size:
-
-        clamp(
-            60px,
-            12vw,
-            120px
-        );
-
-    line-height: 0.8;
-
-    font-weight: 800;
-
-    color: white;
-
-    text-shadow:
-
-        0 8px 0
-        rgba(
-            130,
-            70,
-            170,
-            0.2
-        ),
-
-        0 10px 25px
-        rgba(
-            100,
-            50,
-            150,
-            0.3
-        );
-
-    animation:
-
-        bigTitleFloat
-        4s
-        ease-in-out
-        infinite;
-
-}
-
-
-.sweet-20-title span {
-
-    background:
-
-        linear-gradient(
-            90deg,
-            #ff269f,
-            #714bff,
-            #00aeea
-        );
-
-    -webkit-background-clip: text;
-
-    -webkit-text-fill-color: transparent;
-
-    background-size: 200%;
-
-    animation:
-
-        textGradient
-        3s
-        infinite;
-
-}
-
-
-.floating-name {
-
-    display: flex;
-
-    justify-content: center;
-
-    align-items: center;
-
-    gap: 8px;
-
-    margin-top: 8px;
-
-}
-
-
-.floating-name span {
-
-    font-family: 'Pacifico', cursive;
-
-    font-size:
-
-        clamp(
-            28px,
-            5vw,
-            48px
-        );
-
-    color: white;
-
-    text-shadow:
-
-        0 5px 15px
-        rgba(
-            110,
-            50,
-            160,
-            0.3
-        );
-
-    animation:
-
-        nameFloat
-        2.5s
-        ease-in-out
-        infinite;
-
-}
-
-
-.floating-name b {
-
-    font-size: 30px;
-
-    animation:
-
-        heartBeat
-        1.2s
-        infinite;
-
-}
-
-
-/* =========================================
    PARTY PHOTO
 ========================================= */
 
@@ -410,7 +10,15 @@
 
     width: 170px;
 
+    height: 170px;
+
     margin-top: 15px;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
 
     animation:
 
@@ -428,4 +36,481 @@
 
     z-index: 2;
 
-    width: 150px
+    width: 150px;
+
+    height: 150px;
+
+    object-fit: cover;
+
+    border-radius: 50%;
+
+    border: 7px solid white;
+
+    box-shadow:
+
+        0 8px 25px
+        rgba(
+            100,
+            50,
+            150,
+            0.35
+        );
+
+}
+
+
+/* =========================================
+   PHOTO GLOW
+========================================= */
+
+.party-photo::before {
+
+    content: "";
+
+    position: absolute;
+
+    inset: 0;
+
+    border-radius: 50%;
+
+    background:
+
+        linear-gradient(
+            135deg,
+            #ff4fc3,
+            #7657ff,
+            #00d9ff,
+            #ffdd38
+        );
+
+    background-size: 300% 300%;
+
+    animation:
+
+        glowRotate
+        5s
+        linear
+        infinite;
+
+    filter: blur(12px);
+
+}
+
+
+/* =========================================
+   CANDLE CAKE
+========================================= */
+
+.cake-area {
+
+    position: relative;
+
+    z-index: 5;
+
+    margin-top: 15px;
+
+    font-size: 75px;
+
+    animation:
+
+        cakeFloat
+        2.5s
+        ease-in-out
+        infinite;
+
+}
+
+
+/* =========================================
+   BLOW BUTTON
+========================================= */
+
+.blow-button {
+
+    position: relative;
+
+    z-index: 5;
+
+    margin-top: 15px;
+
+    padding: 14px 28px;
+
+    border: none;
+
+    border-radius: 50px;
+
+    cursor: pointer;
+
+    color: white;
+
+    font-family: 'Fredoka', sans-serif;
+
+    font-size: 16px;
+
+    font-weight: 600;
+
+    background:
+
+        linear-gradient(
+            90deg,
+            #ff269f,
+            #714bff,
+            #00aeea
+        );
+
+    box-shadow:
+
+        0 8px 25px
+        rgba(
+            100,
+            50,
+            180,
+            0.35
+        );
+
+    transition: 0.3s ease;
+
+}
+
+
+.blow-button:hover {
+
+    transform:
+
+        scale(1.12)
+        rotate(-2deg);
+
+    box-shadow:
+
+        0 12px 35px
+        rgba(
+            100,
+            50,
+            180,
+            0.55
+        );
+
+}
+
+
+/* =========================================
+   BIRTHDAY MESSAGE
+========================================= */
+
+.party-message {
+
+    position: relative;
+
+    z-index: 5;
+
+    max-width: 600px;
+
+    margin-top: 15px;
+
+    padding: 0 20px;
+
+    font-size: 17px;
+
+    line-height: 1.6;
+
+    color: white;
+
+    font-weight: 500;
+
+    animation:
+
+        floatingText
+        3s
+        ease-in-out
+        infinite;
+
+}
+
+
+/* =========================================
+   ANIMATIONS
+========================================= */
+
+@keyframes partyBackground {
+
+    0% {
+
+        background-position: 0% 50%;
+
+    }
+
+    50% {
+
+        background-position: 100% 50%;
+
+    }
+
+    100% {
+
+        background-position: 0% 50%;
+
+    }
+
+}
+
+
+@keyframes bubbleMove {
+
+    0% {
+
+        transform:
+
+            translate(
+                0,
+                0
+            )
+            scale(1);
+
+    }
+
+    100% {
+
+        transform:
+
+            translate(
+                50px,
+                -40px
+            )
+            scale(1.2);
+
+    }
+
+}
+
+
+@keyframes starFloat {
+
+    0% {
+
+        transform:
+
+            translateY(0)
+            rotate(0deg)
+            scale(1);
+
+        opacity: 0.5;
+
+    }
+
+    100% {
+
+        transform:
+
+            translateY(-20px)
+            rotate(25deg)
+            scale(1.3);
+
+        opacity: 1;
+
+    }
+
+}
+
+
+@keyframes bigTitleFloat {
+
+    0%,
+    100% {
+
+        transform:
+
+            translateY(0)
+            rotate(-2deg);
+
+    }
+
+    50% {
+
+        transform:
+
+            translateY(-15px)
+            rotate(2deg);
+
+    }
+
+}
+
+
+@keyframes nameFloat {
+
+    0%,
+    100% {
+
+        transform:
+
+            translateY(0)
+            rotate(-3deg);
+
+    }
+
+    50% {
+
+        transform:
+
+            translateY(-12px)
+            rotate(3deg);
+
+    }
+
+}
+
+
+@keyframes heartBeat {
+
+    0% {
+
+        transform: scale(1);
+
+    }
+
+    25% {
+
+        transform: scale(1.25);
+
+    }
+
+    50% {
+
+        transform: scale(1);
+
+    }
+
+    75% {
+
+        transform: scale(1.2);
+
+    }
+
+    100% {
+
+        transform: scale(1);
+
+    }
+
+}
+
+
+@keyframes photoFloat {
+
+    0%,
+    100% {
+
+        transform:
+
+            translateY(0)
+            rotate(-2deg);
+
+    }
+
+    50% {
+
+        transform:
+
+            translateY(-14px)
+            rotate(2deg);
+
+    }
+
+}
+
+
+@keyframes glowRotate {
+
+    0% {
+
+        background-position: 0% 50%;
+
+    }
+
+    50% {
+
+        background-position: 100% 50%;
+
+    }
+
+    100% {
+
+        background-position: 0% 50%;
+
+    }
+
+}
+
+
+@keyframes cakeFloat {
+
+    0%,
+    100% {
+
+        transform:
+
+            translateY(0)
+            rotate(-3deg);
+
+    }
+
+    50% {
+
+        transform:
+
+            translateY(-12px)
+            rotate(3deg);
+
+    }
+
+}
+
+
+@keyframes textGradient {
+
+    0% {
+
+        background-position: 0% 50%;
+
+    }
+
+    50% {
+
+        background-position: 100% 50%;
+
+    }
+
+    100% {
+
+        background-position: 0% 50%;
+
+    }
+
+}
+
+
+/* =========================================
+   MOBILE RESPONSIVE
+========================================= */
+
+@media (max-width: 600px) {
+
+    .sweet-20-title {
+
+        font-size: 75px;
+
+    }
+
+    .party-photo {
+
+        margin-top: 10px;
+
+    }
+
+    .party-message {
+
+        font-size: 15px;
+
+    }
+
+}
